@@ -29,7 +29,7 @@ This name will be used to identify your stream on the private interface, it may 
 
 - - -
 
-### Currently Playing Metadata Source
+### "Currently Playing" Metadata Source
 This feature allows to send the name of the song that is currently aired, or any other text, such as a slogan.
 <br>
 By default, metadata is sent immediately. You can add a delay of several seconds in case the metadata is not sent in sync with the audio.
