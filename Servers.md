@@ -10,3 +10,6 @@ It is also possible to stream in RTP, either in "pure" format using an SDP file 
 Give a name to your server, select its type, the IP address / domain and the port to broadcast to.
 <br>
 Once you've done that, save the configuration. Go to the "Streams" section to set up your first audio stream.
+<br>
+<br>
+_Note: When an asterisk appears next to a server's name, it means that the server has unsaved changes._
