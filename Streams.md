@@ -65,7 +65,7 @@ Of course, you must have configured the SMTP service beforehand for these emails
 <br>
 <br>
 **• Send an email alert if the stream is silent**
-| Feature | Description |
+| Parameter | Description |
 | --- | --- |
 | `Loss Threshold (dB)` | When the audio level is below this value, the stream is considered silent. |
 | `Loss Timeout (seconds)` | Number of seconds before confirming that the stream is silent, which will trigger the sending of an email alert. |
@@ -74,6 +74,6 @@ Of course, you must have configured the SMTP service beforehand for these emails
 
 
 **• Send an email alert if one of the selected streaming servers is unreachable (Connection lost)**
-| Feature | Description |
+| Parameter | Description |
 | --- | --- |
 | `Timeout before alert (seconds)` | Number of seconds to wait before sending an alert email. <br><br> If the connection to the streaming server is restored before the specified number of seconds has elapsed, the alert email will not be sent. |
