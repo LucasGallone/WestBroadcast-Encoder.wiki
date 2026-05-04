@@ -10,9 +10,9 @@ This name will be used to identify your stream on the private interface, it may 
 
 - - -
 
-### Main features
+### Main parameters
 
-| Feature | Description |
+| Parameter | Description |
 | --- | --- |
 | `Auto-start this stream on software boot` | Allows the stream to start automatically when the software launches, without having to log in to the interface. |
 | `Audio Device` | List of audio devices detected on the host machine. <br> The terms in square brackets refer to the various audio engines (MME, WASAPI, etc.) |
@@ -44,7 +44,7 @@ By default, metadata is sent immediately. You can add a delay of several seconds
 - - -
 
 ### Authentication & Destinations
-| Feature | Description |
+| Parameter | Description |
 | --- | --- |
 | `Mount Point` | **This setting is only required for broadcasting to an Icecast server.** <br> Indicates the name of your stream in the URL. Make sure to use a / before the name (e.g. /stream). |
 | `Source Username` | **This setting is only required for broadcasting to an Icecast server.** <br> The username, configured on your Icecast, that will be used to establish a connection between your stream and the server. Default is "source". |
