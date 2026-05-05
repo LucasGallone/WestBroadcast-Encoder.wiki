@@ -40,9 +40,9 @@ Then, click the "Send Test Email" button to ensure that the SMTP service is read
 
 - - -
 
-You can set an interval (in minutes) between email messages. By default, the interval value is 10 minutes.
+You can set an interval (in minutes) between email alerts. By default, the interval value is 10 minutes.
 <br>
-You can shorten or lengthen it as you wish. This prevents you from receiving too many emails in a short period of time.
+You can shorten or lengthen it as you wish. This prevents you from receiving too many alerts in a short period of time.
 
 <img width="530" alt="emails-interval" src="https://github.com/user-attachments/assets/68309896-c6cb-4e07-b606-7b80c05c9ac8" />
 
