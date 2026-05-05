@@ -7,6 +7,8 @@ It is also possible to stream in RTP, either in "pure" format using an SDP file 
 
 <img width="1200" alt="servers" src="https://github.com/user-attachments/assets/0538d694-fd24-4eb2-8ed3-dab27673cfc1" />
 
+- - -
+
 Give a name to your server, select its type, the IP address / domain and the port to broadcast to.
 <br>
 Once you've done that, save the configuration. Go to the "Streams" section to set up your first audio stream.
