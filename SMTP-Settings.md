@@ -40,7 +40,7 @@ Then, click the "Send Test Email" button to ensure that the SMTP service is read
 
 - - -
 
-You can set an interval (in minutes) between email alerts. By default, the interval value is 10 minutes.
+You can set an interval (in minutes) between email alerts. By default, the interval is set to 10 minutes.
 <br>
 You can shorten or lengthen it as you wish. This prevents you from receiving too many alerts in a short period of time.
 
