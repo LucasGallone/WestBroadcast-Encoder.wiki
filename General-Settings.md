@@ -17,6 +17,8 @@ This section allows you to manage various general settings for the encoder and t
 | `Automatic reconnection timeout to streaming servers` | If the connection to the streaming server is lost, the encoder will wait for the specified number of seconds before attempting to reconnect. <br> <br> Attempts to reconnect will be carried out until the connection is restored. |
 | `Enable CPU/RAM Monitoring` | When enabled, this feature allows you to monitor the host computer's CPU and RAM usage in real time via an indicator located in the upper-right corner of the interface. <br> <br> The values are updated every 10 seconds. |
 
+- - -
+
 ### System Management
 | Feature | Description |
 | --- | --- |
