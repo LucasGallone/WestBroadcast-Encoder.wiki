@@ -6,6 +6,9 @@
 This is the Wiki for WestBroadcast Encoder.
 <br>
 Here, you will find all the details you need to set up the encoder, as well as information about its various features.
+<br>
+<br>
+**Last update of this Wiki: May 5, 2026.**
 
 ## Compatibility
 This software has been tested on multiple computers running on Windows 10 and Windows 11, with success.
